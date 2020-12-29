@@ -25,6 +25,10 @@ Polynomial Regression
 Linear Regression
 Support Vector Regression
 
+Source Code
+
+[Source Code](https://github.com/selenalee123/Polynomial-Regression/blob/master/Polynomial%20Regression.ipynb)
+
 ## The need of Polynomial Regression in ML
 
 If we apply a linear model on a linear dataset, then it provides us a good result as we have seen in Simple Linear Regression, but if we apply the same model without any modification on a non-linear dataset. Due to the loss function will increase, the error rate will be high, and accuracy will be decreased.
